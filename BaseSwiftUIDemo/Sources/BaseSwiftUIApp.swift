@@ -22,7 +22,7 @@ struct BaseSwiftUIApp: App {
         WindowGroup {
             appCoordinator.start()
                 .environmentObject(appCoordinator)
-                .preferredColorScheme(.light)
+                .preferredColorScheme(.light) t
         }
     }
 }
